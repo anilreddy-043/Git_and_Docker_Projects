@@ -1,0 +1,10 @@
+st -1 git init
+st -2 git add file.name
+st-3 git commit -m "25"
+st-4 git branch -M main
+st-5 git remote add origin https://github.com/anilreddy-043/Python_daily_task
+st-6 git push -u origin main
+git
+cd C:\Users\anilr\NARESH IT PYTHON WORK
+
+

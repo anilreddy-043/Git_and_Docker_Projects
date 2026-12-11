@@ -6,6 +6,9 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey?logo=windows)
 ![Status](https://img.shields.io/badge/Status-Learning-green)
 
+<img width="1627" height="916" alt="image" src="https://github.com/user-attachments/assets/be5051be-c1c6-4353-90ed-06a0127e071b" />
+
+
 ## 📌 About This Repository
 
 Welcome to my **Git and Docker Learning Repository!**
